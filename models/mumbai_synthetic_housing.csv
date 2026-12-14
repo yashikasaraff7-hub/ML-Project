@@ -1,0 +1,211 @@
+id,title,locality,carpet_area,building_age,floor,bedrooms,bathrooms,parking,lift,gym,price,price_per_sqft,is_synthetic,split,predicted_price,residual
+MUM-101,2 BHK in Andheri,Andheri,1042,3,5,2,2,True,True,False,296.0,28407,True,Train,300.98,-4.98
+MUM-102,1 BHK in Andheri,Andheri,573,9,3,1,1,False,True,True,204.9,35759,True,Train,205.64,-0.74
+MUM-103,3 BHK in Andheri,Andheri,1339,14,14,3,3,True,True,True,375.7,28058,True,Train,359.03,16.67
+MUM-104,4 BHK in Andheri,Andheri,1741,1,21,4,4,True,True,False,443.7,25485,True,Train,448.13,-4.43
+MUM-105,3 BHK in Andheri,Andheri,1438,14,11,3,2,True,True,False,364.1,25320,True,Train,353.11,10.99
+MUM-106,3 BHK in Andheri,Andheri,1154,21,5,3,2,True,True,False,319.7,27704,True,Train,295.99,23.71
+MUM-107,2 BHK in Andheri,Andheri,1004,25,14,2,2,True,True,False,258.2,25717,True,Test,272.76,-14.56
+MUM-108,2 BHK in Andheri,Andheri,1006,18,6,2,2,True,True,True,268.3,26670,True,Test,283.89,-15.59
+MUM-109,3 BHK in Andheri,Andheri,1340,14,19,3,3,True,True,False,328.6,24522,True,Train,355.39,-26.79
+MUM-110,3 BHK in Andheri,Andheri,1393,17,20,3,3,True,True,True,402.2,28873,True,Train,367.94,34.26
+MUM-111,3 BHK in Andheri,Andheri,1432,25,10,3,3,True,True,False,358.9,25063,True,Test,347.19,11.71
+MUM-112,3 BHK in Andheri,Andheri,1126,16,14,3,3,False,True,True,321.4,28544,True,Train,314.59,6.81
+MUM-113,4 BHK in Andheri,Andheri,2364,21,5,4,4,True,True,True,479.5,20283,True,Train,510.08,-30.58
+MUM-114,2 BHK in Andheri,Andheri,686,15,12,2,2,True,True,True,247.8,36122,True,Train,244.48,3.32
+MUM-115,2 BHK in Andheri,Andheri,946,20,12,2,2,True,True,True,255.2,26977,True,Test,276.95,-21.75
+MUM-116,4 BHK in Andheri,Andheri,1827,16,1,4,4,True,True,True,461.5,25260,True,Train,432.6,28.9
+MUM-117,1 BHK in Andheri,Andheri,654,11,3,1,1,True,True,True,210.8,32232,True,Train,224.76,-13.96
+MUM-118,4 BHK in Andheri,Andheri,2567,12,8,4,3,True,True,True,542.4,21130,True,Train,544.62,-2.22
+MUM-119,2 BHK in Andheri,Andheri,786,2,7,2,2,True,True,True,269.9,34338,True,Train,273.11,-3.21
+MUM-120,2 BHK in Andheri,Andheri,866,17,17,2,2,True,True,False,258.2,29815,True,Test,265.15,-6.95
+MUM-121,2 BHK in Andheri,Andheri,855,7,18,2,2,True,True,True,290.4,33965,True,Test,285.6,4.8
+MUM-122,2 BHK in Andheri,Andheri,744,24,3,2,2,True,True,False,221.2,29731,True,Train,226.05,-4.85
+MUM-123,3 BHK in Andheri,Andheri,1141,2,15,3,3,False,True,False,336.7,29509,True,Train,328.76,7.94
+MUM-124,4 BHK in Andheri,Andheri,2065,23,6,4,4,True,True,True,449.3,21758,True,Train,463.06,-13.76
+MUM-125,4 BHK in Andheri,Andheri,2380,9,18,4,3,True,True,True,554.1,23282,True,Train,528.48,25.62
+MUM-126,4 BHK in Andheri,Andheri,2587,19,20,4,4,True,True,False,545.1,21071,True,Train,550.66,-5.56
+MUM-127,4 BHK in Andheri,Andheri,1756,25,2,4,4,True,True,True,375.1,21361,True,Train,410.53,-35.43
+MUM-128,3 BHK in Andheri,Andheri,1316,7,16,3,3,True,True,False,334.6,25426,True,Train,358.82,-24.22
+MUM-129,3 BHK in Andheri,Andheri,1630,7,18,3,3,True,True,True,437.3,26828,True,Train,415.6,21.7
+MUM-130,4 BHK in Andheri,Andheri,1960,11,13,4,3,True,True,False,441.4,22520,True,Train,450.59,-9.19
+MUM-131,3 BHK in Bandra,Bandra,1268,24,15,3,2,True,False,False,502.1,39598,True,Train,520.98,-18.88
+MUM-132,3 BHK in Bandra,Bandra,1326,1,29,3,3,False,False,False,580.7,43793,True,Train,573.09,7.61
+MUM-133,4 BHK in Bandra,Bandra,2285,3,26,4,4,True,True,True,753.1,32958,True,Train,757.41,-4.31
+MUM-134,1 BHK in Bandra,Bandra,666,4,14,1,2,True,True,True,495.1,74339,True,Train,473.59,21.51
+MUM-135,2 BHK in Bandra,Bandra,751,7,22,2,2,True,True,True,488.5,65047,True,Train,491.2,-2.7
+MUM-136,3 BHK in Bandra,Bandra,1593,0,28,3,3,True,True,True,666.5,41839,True,Train,645.58,20.92
+MUM-137,2 BHK in Bandra,Bandra,949,17,17,2,2,True,True,False,507.0,53425,True,Train,495.76,11.24
+MUM-138,3 BHK in Bandra,Bandra,1371,13,22,3,2,True,True,True,506.0,36907,True,Train,579.06,-73.06
+MUM-139,2 BHK in Bandra,Bandra,1093,15,30,2,2,True,False,True,472.0,43184,True,Train,524.16,-52.16
+MUM-140,1 BHK in Bandra,Bandra,596,17,24,1,1,True,True,True,418.1,70151,True,Test,442.84,-24.74
+MUM-141,2 BHK in Bandra,Bandra,1034,3,1,2,2,True,False,False,486.3,47031,True,Train,500.39,-14.09
+MUM-142,3 BHK in Bandra,Bandra,1554,13,23,3,2,True,True,True,644.4,41467,True,Train,607.48,36.92
+MUM-143,4 BHK in Bandra,Bandra,2152,6,30,4,3,True,True,False,772.7,35906,True,Train,718.05,54.65
+MUM-144,2 BHK in Bandra,Bandra,1066,6,1,2,2,True,True,True,540.1,50666,True,Train,523.23,16.87
+MUM-145,2 BHK in Bandra,Bandra,1071,20,18,2,2,True,True,True,539.2,50345,True,Test,518.71,20.49
+MUM-146,1 BHK in Bandra,Bandra,537,19,14,1,1,False,True,True,371.9,69255,True,Test,413.61,-41.71
+MUM-147,2 BHK in Bandra,Bandra,837,7,4,2,2,True,True,True,450.7,53847,True,Train,489.73,-39.03
+MUM-148,1 BHK in Bandra,Bandra,686,9,31,1,1,True,True,False,437.5,63776,True,Train,465.05,-27.55
+MUM-149,2 BHK in Bandra,Bandra,887,13,4,2,2,True,True,True,486.5,54848,True,Train,489.17,-2.67
+MUM-150,2 BHK in Bandra,Bandra,991,23,18,2,2,True,True,True,483.8,48819,True,Train,502.59,-18.79
+MUM-151,1 BHK in Bandra,Bandra,615,24,20,1,1,True,True,False,443.7,72146,True,Train,425.24,18.46
+MUM-152,2 BHK in Bandra,Bandra,785,11,26,2,2,True,True,True,512.6,65299,True,Train,494.14,18.46
+MUM-153,1 BHK in Bandra,Bandra,549,5,24,1,1,True,True,True,506.9,92332,True,Train,451.96,54.94
+MUM-154,1 BHK in Bandra,Bandra,502,15,27,1,1,False,True,True,430.2,85697,True,Train,424.17,6.03
+MUM-155,2 BHK in Bandra,Bandra,1062,5,3,2,2,True,True,True,532.8,50169,True,Train,525.58,7.22
+MUM-156,3 BHK in Bandra,Bandra,1627,8,28,3,3,False,True,True,611.2,37566,True,Test,630.31,-19.11
+MUM-157,2 BHK in Bandra,Bandra,1046,17,24,2,2,True,True,True,502.2,48011,True,Train,523.81,-21.61
+MUM-158,1 BHK in Bandra,Bandra,512,14,10,1,1,True,True,True,418.6,81758,True,Test,422.98,-4.38
+MUM-159,2 BHK in Bandra,Bandra,979,3,28,2,2,True,True,True,591.1,60378,True,Test,535.82,55.28
+MUM-160,3 BHK in Bandra,Bandra,1215,14,13,3,3,True,True,True,557.6,45893,True,Train,557.6,0.0
+MUM-161,3 BHK in Borivali,Borivali,1377,15,9,3,2,True,False,True,299.7,21765,True,Train,291.57,8.13
+MUM-162,2 BHK in Borivali,Borivali,1065,4,12,2,2,False,True,True,259.3,24347,True,Train,264.01,-4.71
+MUM-163,2 BHK in Borivali,Borivali,906,11,11,2,2,False,True,False,228.7,25243,True,Test,221.96,6.74
+MUM-164,1 BHK in Borivali,Borivali,648,1,7,1,1,False,True,True,180.0,27778,True,Train,188.06,-8.06
+MUM-165,2 BHK in Borivali,Borivali,938,12,8,2,2,True,True,False,227.8,24286,True,Train,232.63,-4.83
+MUM-166,1 BHK in Borivali,Borivali,645,19,12,1,1,False,True,True,166.9,25876,True,Train,167.3,-0.4
+MUM-167,3 BHK in Borivali,Borivali,1349,15,19,3,2,True,True,True,312.4,23158,True,Test,309.64,2.76
+MUM-168,1 BHK in Borivali,Borivali,481,19,1,1,1,False,True,True,105.2,21871,True,Test,133.73,-28.53
+MUM-169,2 BHK in Borivali,Borivali,878,22,10,2,2,True,True,True,219.4,24989,True,Train,219.48,-0.08
+MUM-170,4 BHK in Borivali,Borivali,2631,2,14,4,3,False,True,True,508.0,19308,True,Train,520.08,-12.08
+MUM-171,1 BHK in Borivali,Borivali,431,10,20,1,1,False,True,False,124.2,28817,True,Train,145.79,-21.59
+MUM-172,3 BHK in Borivali,Borivali,1448,6,9,3,3,True,True,True,376.4,25994,True,Test,339.36,37.04
+MUM-173,2 BHK in Borivali,Borivali,743,22,6,2,2,True,True,True,182.6,24576,True,Train,195.9,-13.3
+MUM-174,1 BHK in Borivali,Borivali,492,21,12,1,1,False,True,True,136.4,27724,True,Test,141.52,-5.12
+MUM-175,3 BHK in Borivali,Borivali,1179,10,14,3,3,True,True,False,265.9,22553,True,Test,289.58,-23.68
+MUM-176,2 BHK in Borivali,Borivali,739,12,17,2,2,False,True,False,196.9,26644,True,Train,200.22,-3.32
+MUM-177,2 BHK in Borivali,Borivali,808,17,10,2,2,True,True,True,214.9,26597,True,Train,215.67,-0.77
+MUM-178,2 BHK in Borivali,Borivali,843,17,11,2,2,True,True,False,203.1,24093,True,Train,213.95,-10.85
+MUM-179,3 BHK in Borivali,Borivali,1185,1,17,3,3,True,True,True,320.9,27080,True,Train,312.85,8.05
+MUM-180,3 BHK in Borivali,Borivali,1220,22,18,3,2,True,True,False,275.7,22598,True,Train,272.11,3.59
+MUM-181,2 BHK in Borivali,Borivali,894,25,7,2,2,True,True,True,211.8,23691,True,Train,215.43,-3.63
+MUM-182,2 BHK in Borivali,Borivali,790,18,16,2,2,True,True,False,214.3,27127,True,Train,208.62,5.68
+MUM-183,2 BHK in Borivali,Borivali,711,1,19,2,2,True,True,True,241.7,33994,True,Train,229.86,11.84
+MUM-184,2 BHK in Borivali,Borivali,935,23,13,2,2,True,True,False,225.5,24118,True,Train,221.33,4.17
+MUM-185,1 BHK in Borivali,Borivali,427,4,19,1,1,False,True,True,146.9,34403,True,Train,160.29,-13.39
+MUM-186,4 BHK in Borivali,Borivali,2458,1,20,4,4,True,True,False,540.5,21989,True,Train,512.6,27.9
+MUM-187,1 BHK in Borivali,Borivali,542,3,14,1,1,False,True,True,172.8,31882,True,Train,174.98,-2.18
+MUM-188,2 BHK in Borivali,Borivali,791,25,10,2,2,True,True,False,209.6,26498,True,Train,194.5,15.1
+MUM-189,4 BHK in Borivali,Borivali,2158,3,18,4,4,True,True,True,479.7,22229,True,Train,470.83,8.87
+MUM-190,1 BHK in Borivali,Borivali,582,23,17,1,1,True,False,False,149.8,25739,True,Train,143.95,5.85
+MUM-191,2 BHK in Thane,Thane,981,17,7,2,2,True,True,True,202.0,20591,True,Train,200.25,1.75
+MUM-192,1 BHK in Thane,Thane,676,7,31,1,1,True,True,True,173.6,25680,True,Train,173.93,-0.33
+MUM-193,3 BHK in Thane,Thane,1203,5,24,3,2,True,True,False,236.0,19618,True,Train,258.21,-22.21
+MUM-194,2 BHK in Thane,Thane,1031,0,1,2,2,True,True,True,223.8,21707,True,Train,225.94,-2.14
+MUM-195,2 BHK in Thane,Thane,1008,8,28,2,2,True,True,True,229.6,22778,True,Train,233.33,-3.73
+MUM-196,2 BHK in Thane,Thane,901,8,18,2,2,True,True,True,199.0,22087,True,Train,209.16,-10.16
+MUM-197,2 BHK in Thane,Thane,802,11,1,2,2,True,False,True,167.8,20923,True,Train,162.27,5.53
+MUM-198,2 BHK in Thane,Thane,820,20,6,2,2,True,True,False,180.9,22061,True,Train,163.3,17.6
+MUM-199,3 BHK in Thane,Thane,1255,22,30,3,3,True,True,True,284.6,22677,True,Train,266.37,18.23
+MUM-200,1 BHK in Thane,Thane,437,17,26,1,1,False,True,True,126.4,28924,True,Train,110.74,15.66
+MUM-201,3 BHK in Thane,Thane,1429,2,12,3,2,True,True,True,300.1,21001,True,Test,294.53,5.57
+MUM-202,3 BHK in Thane,Thane,1622,11,1,3,3,False,False,True,294.6,18163,True,Test,289.46,5.14
+MUM-203,4 BHK in Thane,Thane,2230,5,6,4,3,True,True,True,431.6,19354,True,Train,419.59,12.01
+MUM-204,1 BHK in Thane,Thane,518,5,17,1,1,True,True,True,132.9,25656,True,Train,141.55,-8.65
+MUM-205,2 BHK in Thane,Thane,996,20,4,2,2,True,True,True,205.5,20633,True,Train,196.05,9.45
+MUM-206,2 BHK in Thane,Thane,985,10,17,2,2,False,True,True,200.9,20396,True,Train,208.73,-7.83
+MUM-207,2 BHK in Thane,Thane,1021,17,15,2,2,True,True,True,194.2,19021,True,Train,212.7,-18.5
+MUM-208,2 BHK in Thane,Thane,988,13,18,2,2,True,True,True,229.4,23219,True,Train,215.53,13.87
+MUM-209,4 BHK in Thane,Thane,1988,3,14,4,4,True,True,True,368.7,18546,True,Train,402.85,-34.15
+MUM-210,4 BHK in Thane,Thane,2425,16,26,4,4,True,True,True,455.2,18771,True,Test,460.86,-5.66
+MUM-211,4 BHK in Thane,Thane,2070,18,28,4,4,True,True,True,416.0,20097,True,Train,406.2,9.8
+MUM-212,4 BHK in Thane,Thane,1885,23,28,4,4,False,True,True,376.9,19995,True,Train,361.93,14.97
+MUM-213,2 BHK in Thane,Thane,710,14,6,2,2,False,True,True,147.9,20831,True,Test,153.01,-5.11
+MUM-214,2 BHK in Thane,Thane,784,15,22,2,2,True,True,True,182.2,23240,True,Train,185.26,-3.06
+MUM-215,2 BHK in Thane,Thane,804,11,7,2,2,True,True,True,179.3,22301,True,Train,181.65,-2.35
+MUM-216,1 BHK in Thane,Thane,673,1,17,1,2,False,True,True,162.4,24131,True,Train,171.39,-8.99
+MUM-217,2 BHK in Thane,Thane,891,14,14,2,2,False,True,True,186.2,20898,True,Train,186.74,-0.54
+MUM-218,1 BHK in Thane,Thane,527,17,26,1,1,True,True,False,114.6,21746,True,Test,126.13,-11.53
+MUM-219,1 BHK in Thane,Thane,618,7,8,1,2,True,False,True,141.8,22945,True,Test,143.11,-1.31
+MUM-220,2 BHK in Thane,Thane,921,17,14,2,2,True,True,True,200.6,21781,True,Train,196.81,3.79
+MUM-221,2 BHK in Navi Mumbai,Navi Mumbai,889,1,15,2,2,True,True,True,214.0,24072,True,Train,201.05,12.95
+MUM-222,1 BHK in Navi Mumbai,Navi Mumbai,523,16,16,1,1,False,True,True,89.7,17151,True,Train,103.7,-14.0
+MUM-223,3 BHK in Navi Mumbai,Navi Mumbai,1546,7,8,3,2,True,True,False,277.0,17917,True,Train,281.08,-4.08
+MUM-224,2 BHK in Navi Mumbai,Navi Mumbai,989,5,22,2,2,True,True,False,221.3,22376,True,Train,208.56,12.74
+MUM-225,2 BHK in Navi Mumbai,Navi Mumbai,761,23,17,2,2,True,True,False,159.6,20972,True,Train,145.83,13.77
+MUM-226,1 BHK in Navi Mumbai,Navi Mumbai,603,6,21,1,1,False,True,True,138.6,22985,True,Train,133.29,5.31
+MUM-227,2 BHK in Navi Mumbai,Navi Mumbai,1060,5,1,2,2,False,True,False,201.3,18991,True,Test,192.81,8.49
+MUM-228,2 BHK in Navi Mumbai,Navi Mumbai,949,10,16,2,2,True,True,True,185.9,19589,True,Test,198.75,-12.85
+MUM-229,2 BHK in Navi Mumbai,Navi Mumbai,773,19,19,2,2,True,False,False,145.6,18836,True,Test,140.39,5.21
+MUM-230,1 BHK in Navi Mumbai,Navi Mumbai,560,7,18,1,1,False,True,True,126.1,22518,True,Train,123.05,3.05
+MUM-231,2 BHK in Navi Mumbai,Navi Mumbai,983,0,8,2,2,True,True,True,197.7,20112,True,Train,210.97,-13.27
+MUM-232,1 BHK in Navi Mumbai,Navi Mumbai,441,21,11,1,1,True,True,True,77.2,17506,True,Train,90.17,-12.97
+MUM-233,1 BHK in Navi Mumbai,Navi Mumbai,617,2,14,1,1,False,True,True,141.0,22853,True,Train,135.19,5.81
+MUM-234,2 BHK in Navi Mumbai,Navi Mumbai,1053,0,7,2,2,True,True,False,215.0,20418,True,Train,212.93,2.07
+MUM-235,1 BHK in Navi Mumbai,Navi Mumbai,674,17,7,1,1,False,True,True,131.7,19540,True,Train,117.91,13.79
+MUM-236,1 BHK in Navi Mumbai,Navi Mumbai,470,3,5,1,1,True,True,True,110.9,23596,True,Train,114.04,-3.14
+MUM-237,2 BHK in Navi Mumbai,Navi Mumbai,1079,14,19,2,2,True,True,True,193.6,17943,True,Train,215.37,-21.77
+MUM-238,1 BHK in Navi Mumbai,Navi Mumbai,524,24,21,1,1,False,True,True,95.1,18149,True,Train,97.06,-1.96
+MUM-239,3 BHK in Navi Mumbai,Navi Mumbai,1385,3,13,3,3,True,True,True,280.4,20245,True,Train,284.66,-4.26
+MUM-240,3 BHK in Navi Mumbai,Navi Mumbai,1647,13,20,3,2,False,True,False,309.7,18804,True,Train,288.24,21.46
+MUM-241,1 BHK in Navi Mumbai,Navi Mumbai,555,17,7,1,1,False,True,True,101.6,18306,True,Train,99.96,1.64
+MUM-242,1 BHK in Navi Mumbai,Navi Mumbai,476,20,6,1,1,False,True,False,78.7,16534,True,Train,75.38,3.32
+MUM-243,2 BHK in Navi Mumbai,Navi Mumbai,1056,10,7,2,2,True,False,False,181.9,17225,True,Train,185.61,-3.71
+MUM-244,2 BHK in Navi Mumbai,Navi Mumbai,905,21,1,2,2,True,True,False,158.5,17514,True,Train,157.42,1.08
+MUM-245,1 BHK in Navi Mumbai,Navi Mumbai,475,24,8,1,1,False,True,True,81.8,17221,True,Train,79.23,2.57
+MUM-246,2 BHK in Navi Mumbai,Navi Mumbai,969,15,21,2,2,True,True,True,190.4,19649,True,Test,199.03,-8.63
+MUM-247,3 BHK in Navi Mumbai,Navi Mumbai,1633,19,17,3,3,True,True,True,285.8,17502,True,Train,303.68,-17.88
+MUM-248,2 BHK in Navi Mumbai,Navi Mumbai,1033,19,9,2,2,False,True,False,178.2,17251,True,Test,176.25,1.95
+MUM-249,3 BHK in Navi Mumbai,Navi Mumbai,1273,14,21,3,3,False,True,True,247.2,19419,True,Train,249.72,-2.52
+MUM-250,2 BHK in Navi Mumbai,Navi Mumbai,893,20,11,2,2,True,False,False,158.8,17783,True,Test,150.72,8.08
+MUM-251,2 BHK in Dadar,Dadar,829,23,5,2,2,True,True,False,362.0,43667,True,Train,346.2,15.8
+MUM-252,3 BHK in Dadar,Dadar,1566,7,3,3,3,False,False,True,484.4,30932,True,Train,474.41,9.99
+MUM-253,1 BHK in Dadar,Dadar,607,24,22,1,1,True,True,True,321.2,52916,True,Train,319.73,1.47
+MUM-254,3 BHK in Dadar,Dadar,1493,17,21,3,2,True,True,False,452.0,30275,True,Train,469.75,-17.75
+MUM-255,2 BHK in Dadar,Dadar,807,6,16,2,2,True,True,False,352.5,43680,True,Train,374.67,-22.17
+MUM-256,2 BHK in Dadar,Dadar,962,17,11,2,2,False,True,False,362.2,37651,True,Train,369.58,-7.38
+MUM-257,1 BHK in Dadar,Dadar,507,8,22,1,1,True,True,False,320.9,63294,True,Train,318.45,2.45
+MUM-258,2 BHK in Dadar,Dadar,737,21,5,2,2,True,True,False,346.8,47056,True,Train,335.02,11.78
+MUM-259,1 BHK in Dadar,Dadar,445,5,5,1,1,False,False,False,298.5,67079,True,Train,275.64,22.86
+MUM-260,2 BHK in Dadar,Dadar,722,6,5,2,2,True,True,True,340.2,47119,True,Train,360.82,-20.62
+MUM-261,2 BHK in Dadar,Dadar,1019,0,17,2,2,False,True,False,390.2,38292,True,Train,405.96,-15.76
+MUM-262,2 BHK in Dadar,Dadar,1038,6,5,2,2,True,True,True,431.3,41551,True,Train,408.49,22.81
+MUM-263,3 BHK in Dadar,Dadar,1347,14,11,3,3,True,True,True,438.8,32576,True,Test,462.2,-23.4
+MUM-264,3 BHK in Dadar,Dadar,1439,3,3,3,3,True,True,False,454.0,31550,True,Train,476.72,-22.72
+MUM-265,4 BHK in Dadar,Dadar,2138,21,2,4,4,True,True,True,582.2,27231,True,Test,577.94,4.26
+MUM-266,3 BHK in Dadar,Dadar,1592,15,18,3,3,True,True,False,467.6,29372,True,Test,495.63,-28.03
+MUM-267,1 BHK in Dadar,Dadar,620,14,10,1,1,False,True,False,327.4,52806,True,Train,308.16,19.24
+MUM-268,3 BHK in Dadar,Dadar,1502,6,21,3,3,True,True,True,451.8,30080,True,Test,504.42,-52.62
+MUM-269,4 BHK in Dadar,Dadar,1762,8,6,4,3,True,True,False,537.2,30488,True,Train,523.52,13.68
+MUM-270,3 BHK in Dadar,Dadar,1562,19,20,3,3,True,True,False,472.0,30218,True,Train,487.31,-15.31
+MUM-271,3 BHK in Dadar,Dadar,1160,6,17,3,3,False,True,True,468.4,40379,True,Test,440.0,28.4
+MUM-272,1 BHK in Dadar,Dadar,504,4,12,1,1,False,True,True,313.0,62103,True,Train,313.57,-0.57
+MUM-273,1 BHK in Dadar,Dadar,629,3,17,1,1,False,True,False,324.6,51606,True,Train,329.99,-5.39
+MUM-274,2 BHK in Dadar,Dadar,877,24,4,2,2,True,False,True,356.3,40627,True,Train,344.83,11.47
+MUM-275,2 BHK in Dadar,Dadar,964,11,18,2,2,True,True,False,391.2,40581,True,Train,393.21,-2.01
+MUM-276,2 BHK in Dadar,Dadar,699,22,2,2,2,True,True,False,325.9,46624,True,Train,325.53,0.37
+MUM-277,2 BHK in Dadar,Dadar,710,25,6,2,2,False,True,True,327.8,46169,True,Train,324.54,3.26
+MUM-278,2 BHK in Dadar,Dadar,953,24,11,2,2,True,True,False,371.7,39003,True,Train,368.37,3.33
+MUM-279,2 BHK in Dadar,Dadar,832,25,4,2,2,True,True,False,334.3,40180,True,Train,343.15,-8.85
+MUM-280,4 BHK in Dadar,Dadar,1944,0,9,4,4,True,True,False,602.8,31008,True,Test,574.85,27.95
+MUM-281,1 BHK in Powai,Powai,707,20,10,1,1,True,True,False,224.7,31782,True,Train,237.84,-13.14
+MUM-282,3 BHK in Powai,Powai,1167,14,3,3,3,False,False,True,315.6,27044,True,Train,319.81,-4.21
+MUM-283,3 BHK in Powai,Powai,1373,17,24,3,3,True,True,True,351.7,25615,True,Train,387.55,-35.85
+MUM-284,3 BHK in Powai,Powai,1291,2,1,3,2,True,True,True,382.0,29589,True,Train,366.33,15.67
+MUM-285,2 BHK in Powai,Powai,888,10,9,2,2,True,True,False,281.6,31712,True,Train,290.92,-9.32
+MUM-286,4 BHK in Powai,Powai,2107,14,29,4,4,True,True,True,550.5,26127,True,Train,519.44,31.06
+MUM-287,3 BHK in Powai,Powai,1480,19,20,3,3,False,True,True,400.7,27074,True,Test,388.19,12.51
+MUM-288,4 BHK in Powai,Powai,1780,3,13,4,4,True,False,True,466.9,26230,True,Train,457.85,9.05
+MUM-289,2 BHK in Powai,Powai,983,24,24,2,2,True,True,True,292.5,29756,True,Train,306.19,-13.69
+MUM-290,2 BHK in Powai,Powai,884,10,32,2,2,True,True,False,288.6,32647,True,Test,308.78,-20.18
+MUM-291,3 BHK in Powai,Powai,1492,13,17,3,2,True,True,True,357.9,23988,True,Train,394.64,-36.74
+MUM-292,2 BHK in Powai,Powai,844,10,17,2,2,True,True,False,291.1,34491,True,Train,290.7,0.4
+MUM-293,2 BHK in Powai,Powai,836,22,19,2,2,True,True,True,307.4,36770,True,Test,282.69,24.71
+MUM-294,3 BHK in Powai,Powai,1306,15,14,3,3,True,True,False,360.6,27611,True,Train,364.32,-3.72
+MUM-295,3 BHK in Powai,Powai,1596,1,2,3,2,True,True,True,396.8,24862,True,Train,414.5,-17.7
+MUM-296,1 BHK in Powai,Powai,663,15,4,1,1,True,True,True,253.8,38281,True,Train,240.94,12.86
+MUM-297,2 BHK in Powai,Powai,1069,20,27,2,2,True,True,False,302.1,28260,True,Train,319.17,-17.07
+MUM-298,3 BHK in Powai,Powai,1393,25,9,3,3,True,True,False,372.8,26762,True,Train,359.93,12.87
+MUM-299,2 BHK in Powai,Powai,881,10,10,2,2,True,True,True,291.9,33133,True,Test,298.47,-6.57
+MUM-300,3 BHK in Powai,Powai,1613,25,13,3,3,True,False,True,408.3,25313,True,Train,389.87,18.43
+MUM-301,1 BHK in Powai,Powai,591,7,13,1,1,True,True,True,266.2,45042,True,Train,248.1,18.1
+MUM-302,4 BHK in Powai,Powai,2642,6,20,4,4,True,False,True,572.6,21673,True,Train,589.48,-16.88
+MUM-303,4 BHK in Powai,Powai,2375,0,32,4,4,False,True,True,535.9,22564,True,Train,571.59,-35.69
+MUM-304,2 BHK in Powai,Powai,871,21,28,2,2,True,True,True,290.3,33330,True,Train,296.55,-6.25
+MUM-305,3 BHK in Powai,Powai,1475,15,14,3,3,True,True,True,424.7,28793,True,Train,397.62,27.08
+MUM-306,3 BHK in Powai,Powai,1171,22,17,3,3,True,True,True,320.7,27387,True,Test,344.7,-24.0
+MUM-307,1 BHK in Powai,Powai,592,0,2,1,1,True,False,True,245.6,41486,True,Train,234.62,10.98
+MUM-308,2 BHK in Powai,Powai,745,21,12,2,2,True,True,True,277.5,37248,True,Test,264.7,12.8
+MUM-309,4 BHK in Powai,Powai,2085,0,32,4,4,True,True,True,558.1,26767,True,Train,537.43,20.67
+MUM-310,2 BHK in Powai,Powai,1032,21,18,2,2,True,True,True,345.9,33517,True,Train,312.82,33.08
